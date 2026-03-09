@@ -1,0 +1,11 @@
+student_id,attendance_percentage,study_hours_per_week,previous_grade,parent_education,internet_access,extra_classes,final_result
+1,85,10,72,secondary,yes,yes,pass
+2,92,12,81,higher,yes,no,pass
+3,60,4,55,primary,no,no,fail
+4,75,6,65,secondary,yes,yes,pass
+5,50,3,48,primary,no,no,fail
+6,95,15,90,higher,yes,yes,pass
+7,40,2,35,primary,no,no,fail
+8,88,8,74,secondary,yes,no,pass
+9,70,5,60,secondary,no,no,fail
+10,82,9,78,higher,yes,yes,pass
